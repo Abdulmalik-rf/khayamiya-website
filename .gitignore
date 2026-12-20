@@ -1,0 +1,9 @@
+# This repository is public: everything is ignored unless it is listed here.
+# Raw photos, brand drafts and old versions stay on the local machine.
+/*
+!/.gitignore
+!/site-v2/
+!/tools/
+/tools/*
+!/tools/serve.js
+!/tools/version-assets.js

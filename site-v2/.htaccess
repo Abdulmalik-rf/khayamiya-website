@@ -1,0 +1,7 @@
+# Always re-check the page itself so phones never pair an old page with new CSS/JS.
+# CSS and JS links carry a content hash (tools/version-assets.js), so those can stay cached.
+<IfModule mod_headers.c>
+  <FilesMatch "\.html?$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
